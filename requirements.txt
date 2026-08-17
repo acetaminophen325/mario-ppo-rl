@@ -1,0 +1,9 @@
+gymnasium==1.0.0
+stable-baselines3[extra]
+sb3-contrib
+shimmy>=1.3.0
+gym-super-mario-bros==7.4.0
+nes-py==8.2.1
+pyglet==1.5.21
+pillow
+numpy<2.0.0
